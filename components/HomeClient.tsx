@@ -12,7 +12,7 @@ const VENTURES = [
     url:      'https://socialmate.studio',
     tag:      'Creator OS',
     tagColor: '#D4A017',
-    desc:     'Multi-platform social media scheduling and AI-powered content tools. What competitors charge $99/month for — we give for $8 or free.',
+    desc:     'Schedule posts to TikTok, YouTube, LinkedIn, X, Bluesky, Discord, Telegram and Mastodon. Free up to 250 posts a month on everything but X; Pro is $8.',
     external: true,
   },
   {
@@ -29,6 +29,14 @@ const VENTURES = [
     tag:      '3D Products — Partnership',
     tagColor: '#e07b39',
     desc:     'Co-founded with Butch Chiappinelli. Modular 3D-printed desk rail systems for streamers and content creators. Matte black, precision-made, modular.',
+    external: true,
+  },
+  {
+    name:     'The Sacred Shelves',
+    url:      'https://freelybible.vercel.app',
+    tag:      'Free Library',
+    tagColor: '#8fb3d9',
+    desc:     'Nine sacred texts in one free library: the Bible, Catholic Bible, Tanakh, Quran, Bhagavad Gita, Dhammapada, Tao Te Ching, Analects and Book of Mormon. Offline, no ads, no account.',
     external: true,
   },
   {
@@ -564,6 +572,15 @@ export default function HomeClient() {
                 className="hover:text-gold transition-colors"
               >
                 RenewalMate
+              </a>
+              <span aria-hidden>·</span>
+              <a
+                href="https://freelybible.vercel.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-gold transition-colors"
+              >
+                The Sacred Shelves
               </a>
               <span aria-hidden>·</span>
               <a

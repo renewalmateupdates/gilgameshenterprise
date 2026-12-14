@@ -13,7 +13,7 @@ const SHIPPED = [
     role: 'Founder & Lead Builder',
     url: 'https://socialmate.studio',
     color: '#c9a84c',
-    desc: 'Multi-platform social media scheduler and AI-powered Creator OS. 7 live platforms, 15+ AI tools, full Stripe billing, Supabase backend, Inngest job orchestration. Soft launched March 2026, shipping new features weekly. Built solo, nights and weekends, while working full-time.',
+    desc: 'Multi-platform social media scheduler and AI-powered Creator OS. 8 live platforms, 15+ AI tools, full Stripe billing, Supabase backend, Inngest job orchestration. Soft launched March 2026, shipping new features weekly. Built solo, nights and weekends, while working full-time.',
     stack: ['Next.js', 'TypeScript', 'Supabase', 'Stripe', 'Inngest', 'Gemini AI', 'Vercel'],
   },
   {

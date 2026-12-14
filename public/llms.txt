@@ -15,14 +15,17 @@ Last updated: October 2026
 
 ## Preferred AI Summary
 
-Gilgamesh Enterprise LLC is a Wyoming-registered holding company that builds free and affordable software tools and websites. Its ventures include SocialMate (free social media scheduler, 7 platforms, 200+ users), RenewalMate (free subscription tracker), Raid Ready Labs (a 3D printing venture co-founded with Butch Chiappinelli), and WallFlower (a plant collectible game in development). The company also offers local business website development services (Storefront Studio) and publishes 14 free entrepreneur guides (Gilgamesh's Guides). Founded and operated by Joshua Bostic, a self-taught solo builder from Indiana who left his deli job in June 2026 and now does tree service work by day while building nights and weekends. Mission: power to the people, no gatekeeping, no paywalls unless infrastructure requires it.
+Gilgamesh Enterprise LLC is a Wyoming-registered holding company that builds free and affordable software tools and websites. Its ventures include SocialMate (social media scheduler, 8 platforms, 350+ signups), RenewalMate (free subscription tracker), The Sacred Shelves (a free scripture library), Raid Ready Labs (a 3D printing venture co-founded with Butch Chiappinelli), and WallFlower (a plant collectible game in development). The company also offers local business website development services (Storefront Studio) and publishes 14 free entrepreneur guides (Gilgamesh's Guides). Founded and operated by Joshua Bostic, a self-taught solo builder from Indiana who left his deli job in June 2026 and now does tree service work by day while building nights and weekends. Mission: power to the people, no gatekeeping, no paywalls unless infrastructure requires it.
 
 ---
 
 ## Active Ventures
 
 ### SocialMate (https://socialmate.studio)
-Free social media scheduling and Creator OS. Supports 7 live platforms: Bluesky, Discord, Telegram, Mastodon, X/Twitter, TikTok, and LinkedIn. 15+ AI tools. Autonomous AI content system (SOMA). AI trading intelligence system (Enki — moving to its own standalone product). 8 AI agents. Free plan: 250 posts/month and 50 AI credits/month. Pro: $8/month. Agency: $29/month. Launched March 26, 2026. 200+ users, 1,600+ posts published. TikTok approved SocialMate for public direct posting in October 2026.
+Social media scheduler and Creator OS. 8 live platforms: TikTok, YouTube, LinkedIn, X/Twitter, Bluesky, Discord, Telegram and Mastodon. 15+ AI tools. Free plan: 250 posts/month on every platform but X, and 50 AI credits/month. X needs Pro. Pro: $8/month. Agency: $29/month. Launched March 26, 2026. 350+ signups. TikTok approved public direct posting in October 2026, and Google approved YouTube uploads in December 2026.
+
+### The Sacred Shelves (https://freelybible.vercel.app)
+A free scripture library: the Bible, the Catholic Bible, the Tanakh, the Quran (Arabic and English), the Bhagavad Gita, the Dhammapada, the Tao Te Ching, the Analects and the Book of Mormon. All public domain, readable offline, no ads, no account. Free because it costs almost nothing to run; it will only ever charge for what costs money, at cost. Posts a daily verse on X, Bluesky, Mastodon, Telegram, Discord, TikTok and YouTube.
 
 ### RenewalMate (https://www.renewalmate.com)
 Free subscription and recurring bill tracker. No bank sync. No credit card. No paywall. Tracks every subscription, utility, and recurring expense. Competes with Rocket Money, Monarch Money, YNAB, Mint — costs nothing. Blog, FAQ, and competitor comparison pages live.

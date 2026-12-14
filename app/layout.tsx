@@ -21,8 +21,8 @@ const dmSans = DM_Sans({
 export const metadata: Metadata = {
   title: 'Gilgamesh Enterprise LLC — Building the Empire',
   description:
-    'Gilgamesh Enterprise is a Wyoming LLC building ventures that tear down paywalls and gatekeeping. Home of SocialMate, RenewalMate, and more.',
-  keywords: ['Gilgamesh Enterprise', 'Joshua Bostic', 'SocialMate', 'RenewalMate', 'Wyoming LLC'],
+    'Gilgamesh Enterprise is a Wyoming LLC building ventures that tear down paywalls and gatekeeping. Home of SocialMate, RenewalMate, The Sacred Shelves and more.',
+  keywords: ['Gilgamesh Enterprise', 'Joshua Bostic', 'SocialMate', 'RenewalMate', 'The Sacred Shelves', 'Wyoming LLC'],
   openGraph: {
     title:       'Gilgamesh Enterprise LLC',
     description: 'Building ventures that tear down paywalls and gatekeeping.',

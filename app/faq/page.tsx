@@ -9,7 +9,7 @@ const FAQS = [
     questions: [
       {
         q: 'What is Gilgamesh Enterprise?',
-        a: 'Gilgamesh Enterprise LLC is a Wyoming-registered holding company founded by Joshua Bostic. It\'s the parent entity for a growing portfolio of ventures - SocialMate, RenewalMate, and Raid Ready Labs. The mission is simple: build tools that tear down paywalls and put real power in people\'s hands.',
+        a: 'Gilgamesh Enterprise LLC is a Wyoming-registered holding company founded by Joshua Bostic. It\'s the parent entity for a growing portfolio of ventures - SocialMate, RenewalMate, The Sacred Shelves and Raid Ready Labs. The mission is simple: build tools that tear down paywalls and put real power in people\'s hands.',
       },
       {
         q: 'Who runs Gilgamesh Enterprise?',
@@ -30,11 +30,15 @@ const FAQS = [
     questions: [
       {
         q: 'What is SocialMate?',
-        a: 'SocialMate (socialmate.studio) is a social media scheduling platform that supports 7 live platforms including Bluesky, TikTok, LinkedIn, Discord, and more. Free plan available. Pro is $8/month - compared to competitors charging $18-99/month.',
+        a: 'SocialMate (socialmate.studio) is a social media scheduler for 8 live platforms: TikTok, YouTube, LinkedIn, X, Bluesky, Discord, Telegram and Mastodon. The free plan covers 250 posts a month on everything but X. Pro is $8/month.',
       },
       {
         q: 'What is RenewalMate?',
         a: 'RenewalMate (renewalmate.com) is a subscription and bill tracker. The average person wastes $273/month on recurring expenses they forgot about. RenewalMate shows you exactly where your money is going - free forever.',
+      },
+      {
+        q: 'What is The Sacred Shelves?',
+        a: 'The Sacred Shelves is a free scripture library: the Bible, the Catholic Bible, the Tanakh, the Quran in Arabic and English, the Bhagavad Gita, the Dhammapada, the Tao Te Ching, the Analects and the Book of Mormon. All public domain, readable offline, with no ads and no account. It is free because it costs almost nothing to run.',
       },
       {
         q: 'What is Raid Ready Labs?',
@@ -143,6 +147,7 @@ export default function FAQPage() {
           <div className="flex gap-5 text-xs text-gray-600">
             <a href="https://socialmate.studio" className="hover:text-[#d4a017]">SocialMate</a>
             <a href="https://www.renewalmate.com" className="hover:text-[#d4a017]">RenewalMate</a>
+            <a href="https://freelybible.vercel.app" className="hover:text-[#d4a017]">The Sacred Shelves</a>
             <a href="https://raidreadylabs.com" className="hover:text-[#d4a017]">Raid Ready Labs</a>
             <a href={shopUrl('footer')} className="hover:text-[#d4a017]">Shop</a>
           </div>
