@@ -147,7 +147,7 @@ export default function FAQPage() {
           <div className="flex gap-5 text-xs text-gray-600">
             <a href="https://socialmate.studio" className="hover:text-[#d4a017]">SocialMate</a>
             <a href="https://www.renewalmate.com" className="hover:text-[#d4a017]">RenewalMate</a>
-            <a href="https://freelybible.vercel.app" className="hover:text-[#d4a017]">The Sacred Shelves</a>
+            <a href="https://sacredshelves.com" className="hover:text-[#d4a017]">The Sacred Shelves</a>
             <a href="https://raidreadylabs.com" className="hover:text-[#d4a017]">Raid Ready Labs</a>
             <a href={shopUrl('footer')} className="hover:text-[#d4a017]">Shop</a>
           </div>
