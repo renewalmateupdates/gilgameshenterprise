@@ -33,7 +33,7 @@ const VENTURES = [
   },
   {
     name:     'The Sacred Shelves',
-    url:      'https://freelybible.vercel.app',
+    url:      'https://sacredshelves.com',
     tag:      'Free Library',
     tagColor: '#8fb3d9',
     desc:     'Nine sacred texts in one free library: the Bible, Catholic Bible, Tanakh, Quran, Bhagavad Gita, Dhammapada, Tao Te Ching, Analects and Book of Mormon. Offline, no ads, no account.',
@@ -575,7 +575,7 @@ export default function HomeClient() {
               </a>
               <span aria-hidden>·</span>
               <a
-                href="https://freelybible.vercel.app"
+                href="https://sacredshelves.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-gold transition-colors"
