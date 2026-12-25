@@ -3,6 +3,9 @@ import { BLOG_POSTS } from '@/lib/blog-posts'
 
 const BASE = 'https://www.gilgameshenterprise.com'
 
+/** Written once at build time, so it can also be a plain file. */
+export const dynamic = 'force-static'
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date()
   return [
