@@ -1,21 +1,23 @@
 import type { Metadata } from 'next'
-import { Outfit, DM_Sans } from 'next/font/google'
+import localFont from 'next/font/local'
 import { Analytics } from '@vercel/analytics/next'
 import EmberField from '@/components/EmberField'
 import './globals.css'
 
-const outfit = Outfit({
-  subsets:  ['latin'],
-  weight:   ['400', '600', '700', '800', '900'],
-  variable: '--font-outfit',
-  display:  'swap',
+// Google's own Latin files, kept here: a build that fetches them fails when Google answers in a
+// shape this Next.js can't read. One file holds every weight. Licenses are beside them.
+const outfit = localFont({
+  src:          [{ path: './fonts/Outfit-latin.woff2', weight: '400 900', style: 'normal' }],
+  variable:     '--font-outfit',
+  display:      'swap',
+  declarations: [{ prop: 'unicode-range', value: 'U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD' }],
 })
 
-const dmSans = DM_Sans({
-  subsets:  ['latin'],
-  weight:   ['400', '500', '600'],
-  variable: '--font-dm-sans',
-  display:  'swap',
+const dmSans = localFont({
+  src:          [{ path: './fonts/DMSans-latin.woff2', weight: '400 600', style: 'normal' }],
+  variable:     '--font-dm-sans',
+  display:      'swap',
+  declarations: [{ prop: 'unicode-range', value: 'U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD' }],
 })
 
 export const metadata: Metadata = {
