@@ -38,7 +38,7 @@ const FAQS = [
       },
       {
         q: 'What is The Sacred Shelves?',
-        a: 'The Sacred Shelves is a free scripture library: the Bible, the Catholic Bible, the Tanakh, the Quran in Arabic and English, the Bhagavad Gita, the Dhammapada, the Tao Te Ching, the Analects and the Book of Mormon. All public domain, readable offline, with no ads and no account. It is free because it costs almost nothing to run.',
+        a: 'The Sacred Shelves is a free scripture library: the Bible, the Catholic Bible, the Tanakh, the Quran in Arabic and English, the Bhagavad Gita, the Dhammapada, the Tao Te Ching, the Analects and the Book of Mormon. All public domain, with no ads and no account needed to read. A free account adds offline downloads, highlights and notes. It is free because it costs almost nothing to run.',
       },
       {
         q: 'What is Raid Ready Labs?',

@@ -36,7 +36,7 @@ const VENTURES = [
     url:      'https://sacredshelves.com',
     tag:      'Free Library',
     tagColor: '#8fb3d9',
-    desc:     'Nine sacred texts in one free library: the Bible, Catholic Bible, Tanakh, Quran, Bhagavad Gita, Dhammapada, Tao Te Ching, Analects and Book of Mormon. Offline, no ads, no account.',
+    desc:     'Nine sacred texts in one free library: the Bible, Catholic Bible, Tanakh, Quran, Bhagavad Gita, Dhammapada, Tao Te Ching, Analects and Book of Mormon. No ads, and no account to read. A free one adds offline downloads.',
     external: true,
   },
   {
@@ -553,7 +553,7 @@ export default function HomeClient() {
               gilgameshenterprisellc@gmail.com
             </GoldButton>
             <div
-              className="mt-8 flex justify-center gap-5 text-sm"
+              className="mt-8 flex flex-wrap justify-center gap-x-5 gap-y-3 text-sm"
               style={{ color: 'rgba(107,96,72,0.65)' }}
             >
               <a
@@ -564,7 +564,7 @@ export default function HomeClient() {
               >
                 SocialMate
               </a>
-              <span aria-hidden>·</span>
+              <span aria-hidden className="hidden sm:inline">·</span>
               <a
                 href="https://www.renewalmate.com"
                 target="_blank"
@@ -573,7 +573,7 @@ export default function HomeClient() {
               >
                 RenewalMate
               </a>
-              <span aria-hidden>·</span>
+              <span aria-hidden className="hidden sm:inline">·</span>
               <a
                 href="https://sacredshelves.com"
                 target="_blank"
@@ -582,7 +582,7 @@ export default function HomeClient() {
               >
                 The Sacred Shelves
               </a>
-              <span aria-hidden>·</span>
+              <span aria-hidden className="hidden sm:inline">·</span>
               <a
                 href="https://socialmate.studio/guides"
                 target="_blank"
@@ -591,7 +591,7 @@ export default function HomeClient() {
               >
                 Guides
               </a>
-              <span aria-hidden>·</span>
+              <span aria-hidden className="hidden sm:inline">·</span>
               <a
                 href={shopUrl('contact')}
                 className="hover:text-gold transition-colors"

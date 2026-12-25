@@ -177,7 +177,7 @@ export default function GuidesPage() {
             <p className="text-[#d4a017] text-xs font-bold tracking-[0.3em] uppercase mb-2">Want them offline? Free.</p>
             <h2 className="text-2xl font-black text-white mb-2">All 14 guides in one PDF</h2>
             <p className="text-gray-400 text-sm leading-relaxed mb-5">
-              The Complete Edition collects all fourteen in one 192-page PDF, corrected for late 2026, with 10 printable worksheets. Free to download, no sign-up. The worksheets, the 2027 content planner and four kits are free too.
+              The Complete Edition collects all fourteen in one 192-page PDF, corrected for late 2026, with 10 printable worksheets. Free with a free SocialMate account. The worksheets, the 2027 content planner and four kits are free too.
             </p>
             <div className="flex flex-col sm:flex-row gap-3">
               <a href="https://socialmate.studio/downloads/gilgameshs-guides-complete-edition.pdf"
