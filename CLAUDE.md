@@ -32,6 +32,21 @@ Dark/gold professional hub for Joshua Bostic's ventures. Lists: SocialMate, Rene
 - Sitemap is submitted to Google Search Console (DNS TXT verified). When resubmitting, enter only `sitemap.xml`, not the full URL.
 - Mirror SocialMate's workflow discipline: one branch + one PR per change, always open a PR after pushing and give the direct link.
 
+## Hosting
+
+Live on Vercel, which builds `master` and branches named `preview/...`, nothing else (`vercel.json`).
+
+It is also ready for Cloudflare's free plan, as one Worker (`wrangler.jsonc`): the whole site is plain
+files (`output: 'export'`, only when `WORKERS_CI` or `STATIC_EXPORT` is 1), and `cloudflare/worker.ts` answers the
+inquiry form. The form's own code is `lib/contact.ts`, used on both. A page that needs a server has
+to be named `*.server.ts` or the Cloudflare build stops. To move it:
+
+1. Cloudflare > Workers & Pages > Create application > GitHub > this repository. The Worker must be named
+   `gilgameshenterprise`. Build command `npm run build`, deploy command `npx wrangler deploy`.
+2. Settings > Variables and Secrets: `RESEND_API_KEY`, as a secret.
+3. Check it on its workers.dev address, send one test inquiry, then move the domain. Keep the Google mail
+   records and `shop`, which is Shopify's. The bare address goes to `www`, by a redirect rule.
+
 ## Storefront Studio pricing (set Nov 15, 2026)
 
 Starter $1,000 (up to 5 pages), Standard $2,000 (up to 10), Pro $3,000+ (15 to 20, blog, town SEO). A free sample site comes first, half up front, half at launch. Care $49/month, Growth $99/month. Domains are in the client's name, billed at cost, never guaranteed. No calls: the process is form, free sample, email. Keep `app/storefront-studio/page.tsx`, `app/faq/page.tsx`, `components/HomeClient.tsx` and `public/llms.txt` in agreement. Sample sites are built from JSON in the local `storefront-demos` folder (`node build.mjs`).

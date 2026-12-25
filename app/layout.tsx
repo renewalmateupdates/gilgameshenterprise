@@ -45,7 +45,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <div className="relative flex flex-col min-h-full" style={{ zIndex: 1 }}>
           {children}
         </div>
-        <Analytics />
+        {process.env.WORKERS_CI !== '1' && <Analytics />}
       </body>
     </html>
   )
