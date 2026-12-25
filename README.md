@@ -1,3 +1,21 @@
+# gilgameshenterprise.com
+
+## Where it runs
+
+The live site runs at Vercel, and every merge to `master` puts it up there.
+
+It is ready for Cloudflare's free plan, as plain files with one small Worker for the inquiry form.
+A checked copy is at https://gilgameshenterprise.storefrontstudio.workers.dev. The domain moves when
+its name servers do. To put the copy up again, in Git Bash:
+
+```bash
+rm -rf .next out && WORKERS_CI=1 npm run build && npx wrangler deploy
+```
+
+The form there needs the secret `RESEND_API_KEY`. Without it the form says the message wasn't sent.
+
+## Development
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
